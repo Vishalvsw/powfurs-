@@ -25,7 +25,6 @@ export const Navbar: React.FC<NavbarProps> = () => {
     { label: 'Products', href: '#products' },
     { label: 'Pawfurrs Combo', href: '#combo' },
     { label: 'About Us', href: '#about' },
-    { label: 'Contact', href: '#contact' },
   ];
 
   const defaultWhatsappUrl = buildWhatsAppLink(

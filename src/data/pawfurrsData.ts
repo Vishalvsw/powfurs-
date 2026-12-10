@@ -1,7 +1,3 @@
-import clothingImage from "../assets/images/product_pet_clothing_1792649046033.jpg";
-import groomingImage from "../assets/images/product_pet_grooming_1792649046383.jpg";
-import accessoriesImage from "../assets/images/product_pet_accessories_1792649046805.jpg";
-import toysImage from "../assets/images/product_pet_toys_1792649048598.jpg";
 /**
  * Pawfurrs Brand Data and Configuration
  * "Spoiling Pets Since Day 1."
@@ -35,10 +31,10 @@ export const BRAND_CONFIG = {
   whatsappNumber: '15553827297',
   displayWhatsappNumber: '+1 (555) 382-7297',
   phone: '+1 (555) 382-7297',
-  email: 'hello@pawfurrs.com',
-  location: 'Austin, Texas',
+  email: 'vinaykamble068@gmail.com',
+  location: '1st Cross, Old Managammanapalya Road, 560068 Bangalore',
   social: {
-    instagram: 'https://instagram.com/pawfurrs',
+    instagram: 'https://www.instagram.com/pawf_urrs/',
     facebook: 'https://facebook.com/pawfurrs',
     youtube: 'https://youtube.com/@pawfurrs',
   },
@@ -58,7 +54,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     title: 'Pet Clothing',
     subtitle: 'Comfort & Style',
     description: 'Comfortable and stylish clothing designed to make your pet feel special.',
-    image: clothingImage,
+    image: '/src/assets/images/product_pet_clothing_1792649046033.jpg',
     alt: 'Happy dog wearing cozy stylish beige and forest green knitted pet sweater',
     highlights: ['Soft breathable yarns', 'Non-restrictive ergonomic fit', 'Gentle on sensitive coats'],
     whatsappMessage: "Hi Pawfurrs! I'm interested in Pet Clothing and would like to know more about the available styles and sizing.",
@@ -68,7 +64,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     title: 'Pet Grooming',
     subtitle: 'Daily Care & Wellness',
     description: 'Everyday grooming essentials to help keep your pet clean, comfortable and cared for.',
-    image: groomingImage,
+    image: '/src/assets/images/product_pet_grooming_1792649046383.jpg',
     alt: 'Premium natural bamboo pet brush, stainless comb, and organic soothing paw balm',
     highlights: ['Natural bamboo & gentle bristles', 'Smooth deshedding action', 'Skin-friendly organic balms'],
     whatsappMessage: "Hi Pawfurrs! I'm interested in Pet Grooming essentials and would like to know more about product details.",
@@ -78,7 +74,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     title: 'Pet Accessories',
     subtitle: 'Everyday Convenience',
     description: 'Thoughtful accessories that bring convenience and style to everyday pet life.',
-    image: accessoriesImage,
+    image: '/src/assets/images/product_pet_accessories_1792649046805.jpg',
     alt: 'Sage green pet collar with solid brass hardware and matching braided leash',
     highlights: ['Supple durable materials', 'Rust-resistant brass hardware', 'Comfort-padded inner lining'],
     whatsappMessage: "Hi Pawfurrs! I'm interested in Pet Accessories and would like to know more about sizes and colors.",
@@ -88,7 +84,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     title: 'Pet Toys',
     subtitle: 'Play & Engagement',
     description: 'Fun and engaging toys to keep your furry companions curious, active and entertained.',
-    image: toysImage,
+    image: '/src/assets/images/product_pet_toys_1792649048598.jpg',
     alt: 'Safe modern pet toys including cotton chew rope, textured rubber ball, and plush lion',
     highlights: ['Pet-safe chew-resistant textures', 'Engaging interactive play', 'Mental stimulation'],
     whatsappMessage: "Hi Pawfurrs! I'm interested in Pet Toys and would like to know more about suitable options for my pet.",
