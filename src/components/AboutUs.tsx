@@ -1,4 +1,4 @@
-import visionImage from "../assets/images/vision_pet_owner_care_1792649045635.jpg";
+import visionImage from "../assets/images/groming care.jpeg";
 import React, { useState } from 'react';
 import { PawfurrsLogo } from './PawfurrsLogo';
 
