@@ -1,0 +1,6 @@
+{
+  "name": "Pawfurrs - Premium Pet Lifestyle",
+  "description": "Discover Pawfurrs pet clothing, grooming essentials, accessories, toys and our signature pet combo. Spoiling pets since day 1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
