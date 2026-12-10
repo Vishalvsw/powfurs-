@@ -52,7 +52,7 @@ export const Vision: React.FC = () => {
               <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[#244A3B]/10 aspect-4/3 sm:aspect-16/11 lg:aspect-4/3 bg-[#FFF9F2]">
                 {!imgError ? (
                   <img
-                    src=visionImage
+                    src={visionImage}
                     alt="Happy pet owner laughing and embracing her happy rescue dog in a sunlit living room"
                     className="w-full h-full object-cover object-center"
                     referrerPolicy="no-referrer"

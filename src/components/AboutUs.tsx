@@ -21,7 +21,7 @@ export const AboutUs: React.FC = () => {
               <div className="relative rounded-2xl overflow-hidden shadow-xl border border-[#244A3B]/10 aspect-4/3 sm:aspect-16/11 lg:aspect-4/3 bg-white">
                 {!imgErr ? (
                   <img
-                    src=visionImage
+                    src={visionImage}
                     alt="A joyful pet owner and dog sharing a warm moment at home"
                     className="w-full h-full object-cover object-center"
                     referrerPolicy="no-referrer"
