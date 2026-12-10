@@ -1,3 +1,4 @@
+import heroImage from "../assets/images/hero_pawfurrs_pets_1792649044091.jpg";
 import React, { useState } from 'react';
 import { BRAND_CONFIG, buildWhatsAppLink } from '../data/pawfurrsData';
 import { MessageCircle, ArrowDown, Sparkles, Heart } from 'lucide-react';
@@ -108,7 +109,7 @@ export const Hero: React.FC = () => {
               <div className="relative rounded-2xl overflow-hidden bg-white shadow-xl border border-[#244A3B]/10 aspect-4/3 sm:aspect-16/10 lg:aspect-4/3">
                 {!imageError ? (
                   <img
-                    src="/assets/images/hero_pawfurrs_pets_1792649044091.jpg"
+                    src=heroImage
                     alt="Happy golden retriever puppy and fluffy cat sitting next to the luxury forest green Pawfurrs gift box"
                     className="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-102"
                     referrerPolicy="no-referrer"

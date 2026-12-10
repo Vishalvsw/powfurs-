@@ -1,3 +1,4 @@
+import comboImage from "../assets/images/combo_pawfurrs_giftbox_1792649047708.jpg";
 import React, { useState } from 'react';
 import { COMBO_ITEMS, buildWhatsAppLink } from '../data/pawfurrsData';
 import { MessageCircle, Sparkles, CheckCircle2, Gift, Shirt, Scissors, ShieldCheck, HeartHandshake } from 'lucide-react';
@@ -57,7 +58,7 @@ export const PawfurrsCombo: React.FC = () => {
             <div className="relative rounded-3xl overflow-hidden bg-black/20 p-2 sm:p-3 border border-white/15 shadow-2xl">
               <div className="relative rounded-2xl overflow-hidden aspect-16/10 sm:aspect-16/9 bg-[#1a372c]">
                 <img
-                  src="/assets/images/combo_pawfurrs_giftbox_1792649047708.jpg"
+                  src=comboImage
                   alt="The Pawfurrs Signature Combo gift box open showing pet clothing, bamboo brush, collar and rope toy"
                   className="w-full h-full object-cover object-center"
                   referrerPolicy="no-referrer"
