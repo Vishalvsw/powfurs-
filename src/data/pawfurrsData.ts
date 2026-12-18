@@ -32,9 +32,9 @@ export const BRAND_CONFIG = {
   tagline: 'Spoiling Pets Since Day 1.',
   eyebrow: 'A LITTLE MORE LOVE FOR EVERY PAW',
   // Official WhatsApp business number (without spaces or plus sign for wa.me API)
-  whatsappNumber: '15553827297',
-  displayWhatsappNumber: '+1 (555) 382-7297',
-  phone: '+1 (555) 382-7297',
+  whatsappNumber: '9019070425',
+  displayWhatsappNumber: '+91 9019070425',
+  phone: '+91 9019070425',
   email: 'vinaykamble068@gmail.com',
   location: '1st Cross, Old Managammanapalya Road, 560068 Bangalore',
   social: {
