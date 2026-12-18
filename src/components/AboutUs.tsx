@@ -38,12 +38,7 @@ export const AboutUs: React.FC = () => {
 
                 {/* Corner stamp */}
                 <div className="absolute bottom-4 left-4 bg-white/95 backdrop-blur-md px-3.5 py-2 rounded-xl border border-[#244A3B]/10 shadow-xs">
-                  <span className="text-xs font-bold text-[#244A3B] tracking-wider uppercase block">
-                    Our Roots
-                  </span>
-                  <span className="text-[11px] text-[#292B28]/70">
-                    Boutique pet care & lifestyle
-                  </span>
+ 
                 </div>
               </div>
             </div>
@@ -61,7 +56,7 @@ export const AboutUs: React.FC = () => {
 
             <div className="space-y-4 text-base sm:text-lg text-[#292B28]/85 leading-relaxed mb-8">
               <p>
-                Pawfurrs is a pet brand created for people who believe their pets deserve more than just products — they deserve care, comfort, style and happiness.
+                Pawfurrs is a pet brand created for people who belOur Rootsieve their pets deserve more than just products — they deserve care, comfort, style and happiness.
               </p>
               <p>
                 We are starting our journey with carefully selected pet clothing, grooming products, accessories and toys.
@@ -74,17 +69,6 @@ export const AboutUs: React.FC = () => {
               </p>
             </div>
 
-            {/* Closing Tagline Lockup */}
-            <div className="pt-6 border-t border-[#244A3B]/15 flex items-center justify-between flex-wrap gap-4">
-              <div>
-                <p className="text-xl sm:text-2xl font-bold text-[#244A3B] tracking-tight">
-                  Pawfurrs — Spoiling Pets Since Day 1.
-                </p>
-                <span className="text-xs text-[#292B28]/60 mt-1 block">
-                  Thoughtfully selected essentials for modern pet families
-                </span>
-              </div>
-            </div>
           </div>
         </div>
       </div>
