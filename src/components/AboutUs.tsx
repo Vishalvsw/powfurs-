@@ -18,17 +18,17 @@ export const AboutUs: React.FC = () => {
                 aria-hidden="true"
               />
 
-              <div className="relative rounded-2xl overflow-hidden shadow-xl border border-[#244A3B]/10 aspect-4/3 sm:aspect-16/11 lg:aspect-4/3 bg-white">
+              <div className="relative rounded-2xl overflow-hidden shadow-xl border border-[#244A3B]/10 bg-white">
                 {!imgErr ? (
                   <img
                     src={visionImage}
                     alt="A joyful pet owner and dog sharing a warm moment at home"
-                    className="w-full h-full object-cover object-center"
+                    className="w-full h-auto max-h-[520px] object-contain object-center"
                     referrerPolicy="no-referrer"
                     onError={() => setImgErr(true)}
                   />
                 ) : (
-                  <div className="w-full h-full flex flex-col items-center justify-center p-8 bg-[#244A3B]/5 text-center">
+                  <div className="w-full h-full min-h-[320px] flex flex-col items-center justify-center p-8 bg-[#244A3B]/5 text-center">
                     <PawfurrsLogo size="lg" />
                     <span className="text-sm text-[#244A3B] mt-3 font-semibold">
                       Spoiling Pets Since Day 1.
@@ -38,7 +38,6 @@ export const AboutUs: React.FC = () => {
 
                 {/* Corner stamp */}
                 <div className="absolute bottom-4 left-4 bg-white/95 backdrop-blur-md px-3.5 py-2 rounded-xl border border-[#244A3B]/10 shadow-xs">
- 
                 </div>
               </div>
             </div>
@@ -56,7 +55,7 @@ export const AboutUs: React.FC = () => {
 
             <div className="space-y-4 text-base sm:text-lg text-[#292B28]/85 leading-relaxed mb-8">
               <p>
-                Pawfurrs is a pet brand created for people who belOur Rootsieve their pets deserve more than just products — they deserve care, comfort, style and happiness.
+                Pawfurrs is a pet brand created for people who believe their pets deserve more than just products — they deserve care, comfort, style and happiness.
               </p>
               <p>
                 We are starting our journey with carefully selected pet clothing, grooming products, accessories and toys.
