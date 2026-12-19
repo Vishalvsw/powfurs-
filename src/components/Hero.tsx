@@ -40,7 +40,7 @@ export const Hero: React.FC = () => {
 
             {/* Supporting Tagline */}
             <p className="text-xl sm:text-2xl font-semibold text-[#244A3B]/90 tracking-tight mb-5">
-              Spoiling Pets Since Day 1.
+              Spoiling Pets Since.
             </p>
 
             {/* Description */}
@@ -121,7 +121,7 @@ export const Hero: React.FC = () => {
                       <Sparkles className="w-8 h-8 text-[#C8D8C0]" />
                     </div>
                     <span className="text-lg font-bold text-[#244A3B]">PAWFURRS</span>
-                    <span className="text-xs text-[#292B28]/70 mt-1">Spoiling Pets Since Day 1.</span>
+                    <span className="text-xs text-[#292B28]/70 mt-1">Spoiling Pets Since .</span>
                   </div>
                 )}
 
@@ -136,7 +136,7 @@ export const Hero: React.FC = () => {
                     </span>
                   </div>
                   <span className="text-xs font-semibold px-2.5 py-1 rounded-md bg-[#244A3B] text-white">
-                    Day 1
+              
                   </span>
                 </div>
               </div>
